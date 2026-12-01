@@ -130,7 +130,7 @@ I studied biology at Institut Teknologi Sepuluh Nopember in Indonesia. Before mo
 
 I use **R** for analysis, visualization, and reproducible reporting. Sometimes I turn what I learn into [notes and examples](https://github.com/danilyanedo7/biocomp), small tools, or tutorials. You can browse my [projects](/projects/), [presentations](/post/dashboard_collection/), or [curriculum vitae](/uploads/resume.pdf).
 
-Outside academia, I try to remember that not everything has to be productive. I enjoy reading, digital drawing, [photography](https://danilyan.myportfolio.com/), bouldering, hiking, cooking, and meeting new people. None of these things needs to become a project, a skill, or an achievement. I simply enjoy doing them.
+Outside academia, I try to remember that not everything has to be productive. I enjoy reading, digital drawing, [photography](https://danilyanedo7.github.io/photography/), bouldering, hiking, cooking, and meeting new people. None of these things needs to become a project, a skill, or an achievement. I simply enjoy doing them.
 
 ## Language
 1. Bahasa Indonesia (Native)
