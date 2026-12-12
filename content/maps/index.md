@@ -85,6 +85,38 @@ maps:
     preview_format: png
     alt: "A detailed map around the University of Tokyo, with orange and cream building blocks, dark street outlines, and green park areas."
     caption: "Buildings, streets, and open spaces around the University of Tokyo."
+  - id: banda-slab
+    title: Beneath the Banda Sea
+    category: Earthquakes
+    image: /maps/previews/banda_slab_full_annotated.webp
+    alt: "A three-dimensional block of the Banda Sea floor above a dark background, with thousands of glowing earthquake locations descending beneath it from yellow to violet, and six of the largest earthquakes labelled."
+    caption: "Earthquakes beneath the Banda Sea, plotted at their depth and tracing the sinking slab to almost 600 km, with the largest labelled."
+  - id: nahant-algae
+    title: Currents and algae off Nahant
+    category: Animation
+    image: /maps/previews/nahant_algae_wide_timeseries_8h.webp
+    width: 960
+    height: 540
+    alt: "Surface currents streaking past the Nahant coast, with green algae spreading through the water near the shore."
+    caption: "An animation of surface currents and algae off Nahant from 23 July to 23 October 2010, in 8-hour steps."
+  - id: antarctica-1939
+    title: Antarctica, 1939
+    category: Historical map
+    image: /maps/previews/antarctica_1939_full.webp
+    alt: "A 1939 map of Antarctica with the ice sheet and coastal mountains raised in shaded relief, pale blue seas, territorial claim lines, and a curved inset of the Australian Antarctic Territory coast across the top."
+    caption: "A 1939 Australian map of Antarctica, with the continent’s terrain brought out in shaded relief."
+  - id: fuji-1945
+    title: Fuji-san, 1945
+    category: Historical map
+    image: /maps/previews/fuji_1945_full.webp
+    alt: "A 1:250,000 map sheet of central Japan around Mount Fuji in shaded relief, with red roads, the Kofu basin, and Suruga Bay in blue along the bottom."
+    caption: "A 1945 map sheet of the country around Mount Fuji, from the Kofu basin to Suruga Bay, with shaded relief."
+  - id: kagoshima-1944
+    title: Kagoshima, 1944
+    category: Historical map
+    image: /maps/previews/kagoshima_1944_full.webp
+    alt: "A 1:250,000 map sheet of southern Kyushu in shaded relief, with Kagoshima Bay and the Sakurajima volcano at the centre, red roads across the peninsulas, and the East China Sea in deep blue."
+    caption: "A 1944 map sheet of southern Kyushu around Kagoshima Bay and Sakurajima, with shaded relief."
 ---
 
 I enjoy making maps, especially exploring the artistic side of 3D terrain. If you’re interested in a print or have an idea for a map, [I’d be happy to chat](/#contact).
