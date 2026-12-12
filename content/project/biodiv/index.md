@@ -25,14 +25,14 @@ url_video: "https://youtu.be/8T7dhok7qD8?si=xXgrv0QmZeu-NtOR"
 slides: ""
 ---
 Alas Karetan is a forest located in Kediri, East Java, Indonesia.  This forest plays an important role in the hydrological cycle and preservation of artesian springs at that location.  This tropical forest is a heterogeneous forest with high canopy cover.  The surrounding community directly benefits in the form of sustainable use of natural resources.  Apart from that, this forest is also a local recreation area for tourists.
-![](/alaska.jpeg 'Arthropod Sampling')
-![](/alaska2.jpeg 'Pinwheel Mushroom')
-![](/alaska3.jpeg 'Pigeon Orchid')
-![](/alaska4.jpeg 'Ink Cap Mushroom')
+![](/alaska.webp 'Arthropod Sampling')
+![](/alaska2.webp 'Pinwheel Mushroom')
+![](/alaska3.webp 'Pigeon Orchid')
+![](/alaska4.webp 'Ink Cap Mushroom')
 
 Under the supervision of Iska Desmawati, M.Si., and Indah Trisnawati, Ph.D., the research team surveyed trees, shrubs, insects, epiphytic plants, and fungi. The team also assessed tree mortality using the [ForestGEO mortality and damage protocol](https://forestgeo.si.edu/protocols/tree-mortality-damage-protocol).
 
-![](/alaska5.jpeg 'Tree Mortality Assesment')
+![](/alaska5.webp 'Tree Mortality Assesment')
 
 The project documented biodiversity patterns and explored how environmental conditions and human activity may relate to them. The resulting field records can serve as a reference for future monitoring and local conservation work.
 ![](/alaska6.jpeg 'Tree scientist, botanist, and entomologist in the field')

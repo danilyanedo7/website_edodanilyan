@@ -29,7 +29,7 @@ But for students from my background, the academic hurdle was only half the battl
 When I finally made it to university, it felt like entering a room where everyone else understood something I didn’t. People talked about interests they had cultivated for years, about academic ambitions and research passions. Their confidence came from a stability I had never known. I listened, but my mind drifted elsewhere, to the people at home who had given up far more than I liked to admit so that I could sit in those classrooms at all. With this, my education never felt like mine alone.
 
 <figure style="width:100%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/first_scholar.jpeg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/first_scholar.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">Coming from a family with no prior university graduates, earning a bachelor’s degree marked a turning point</figcaption>
 </figure>
 

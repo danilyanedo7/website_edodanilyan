@@ -27,7 +27,7 @@ I didn’t grow up imagining a life full of academic degrees or international op
   <div class="col-md-4">
     <figure class="mb-0">
       <img
-        src="/dream.jpeg"
+        src="/dream.webp"
         alt="Me and my mom, circa 2003"
         class="img-fluid"
         style="border-radius: 12px; display: block;"
@@ -62,7 +62,7 @@ Living with my grandparents brought a new set of challenges. My grandfather work
   <div class="col-md-4">
     <figure class="mb-0">
       <img
-        src="/dream1.jpeg"
+        src="/dream1.webp"
         alt="A house where I used to live"
         class="img-fluid"
         style="border-radius: 12px; display: block;"
@@ -117,7 +117,7 @@ In 2022, I started a full-time remote job and received an Erasmus+ scholarship t
   <div class="col-md-4">
     <figure class="mb-0">
       <img
-        src="/aboutme.jpeg"
+        src="/aboutme.webp"
         alt="A rare moment where I actually believed in myself :D"
         class="img-fluid"
         style="border-radius: 12px; display: block;"
@@ -134,7 +134,7 @@ A few months later, I applied to PhD programs at ETH Zurich, the University of Z
 
 I know I did not get here alone. My family, teachers, friends, scholarships, and a lot of luck helped me along the way. Their support is one reason I now try to help other students find their own paths.
 
-![](/unilife.jpeg 'Few slices of Uni Life')
+![](/unilife.webp 'Few slices of Uni Life')
 
 <div class="row align-items-center">
   <div class="col-md-8">
@@ -149,7 +149,7 @@ I know I did not get here alone. My family, teachers, friends, scholarships, and
   <div class="col-md-4">
     <figure class="mb-0">
       <img
-        src="/dream2.jpeg"
+        src="/dream2.webp"
         alt="Some of my mentees who continued their studies abroad"
         class="img-fluid"
         style="border-radius: 12px; display: block;"
@@ -164,7 +164,7 @@ I know I did not get here alone. My family, teachers, friends, scholarships, and
 
 Sometimes people look at my life now and think everything happened easily. They do not see the rejections, the financial problems, or the people who helped me keep going. I am not sharing this story because I want anyone to feel sorry for me. I am sharing it because someone with a distant dream might need to know that life can change.
 
-![](/sayap.jpeg )
+![](/sayap.webp )
 > '*Mimpi itu selayaknya sayap, ia yang akan membawamu terbang kemana pun*' 
 
 > '*Dreams are like wings, they're what will carry you wherever you want to go*'

@@ -32,7 +32,7 @@ Life Science Zurich Graduate School adalah sebuah institusi pendidikan tinggi ya
 4. Mendapatkan undangan interview dengan lab (mereka sebutnya lab visit)
 5. Kontrak kerja
 
-![](/step-edo-zurich.jpeg 'Stepku selama ini')
+![](/step-edo-zurich.webp 'Stepku selama ini')
 
 ## Mendaftar melalui portal website LSZGS
 Langkah pertama dalam proses pendaftaran di Life Science Zurich Graduate School adalah mendaftar melalui portal resmi mereka di [situs web](https://www.lifescience-graduateschool.uzh.ch/en/application.html).
@@ -61,13 +61,13 @@ Nah, saat isi kuisioner ini, temen temen juga diminta untuk melampirkan CV([klik
 
 **C. Pengumuman keputusan**\
 Setelah semua tahap di atas selesai, LSZGS akan mengumumkan keputusan seleksi dokumen kepada para pelamar.pelamar yang diterima akan mendapatkan tawaran untuk melanjutkan ke tahap selanjutnya dalam proses penerimaan, yaitu admission interview. Tapi di antara itu, temen temen setelah lolos akan dikumpulkan dengan seluruh kandidat yang lolos dokumen untuk dijelaskan bagaimana proses selanjutnya berlangsung, akan ada juga sesi meet and greet dengan PhD student yang lagi aktif, nah manfaatkan kesempatan ini buat tanya tanya lebih banyak deh yaa. Temen-temen juga bisa interaksi sama kandidat lain dan nanya nanya pengalam mereka kuliah, minat riset bahkan sharing porto. Intinya have fun, deh!
-![](/mim-gathering.png 'MIM Gathering')
+![](/mim-gathering.webp 'MIM Gathering')
 
 ## Masuk tahap admission interview
 Proses wawancara penerimaan (admission interview) di LSZGS adalah tahap penting dalam seleksi calon mahasiswa untuk program pascasarjana. Calon mahasiswa yang telah lolos seleksi dokumen biasanya akan diundang untuk mengikuti wawancara penerimaan. Sebelum wawancara, penting bagi calon mahasiswa untuk mempersiapkan diri dengan baik. Calon mahasiswa diminta untuk melakukan presentasi singkat tentang riset mereka sebelumnya, seperti tesis atau skripsi, selama sekitar 15 menit. Nah aku sendiri presentasikan 2 2nya dengan bentuk graphical abstract. I wish i could show my slide, but it contains confidential information karena paperku belum accepted. Contohnya di bawah ini.
-![](/graphicalabstract.jpg 'Graphical abstract tesis')
+![](/graphicalabstract.webp 'Graphical abstract tesis')
 Oiya, ini adalah kesempatan bagi temen temen untuk menjelaskan apa yang telah dpelajari dan temukan. Setelah presentasi, ada sesi tanya jawab yang biasanya berlangsung sekitar satu jam. Mereka ingin memahami lebih dalam tentang bagaimana riset tersebut dilakukan, apa yang ditemukan, dan mengapa hal itu penting, tidak hanya itu nanti temen temen akan ditanya hal tersulit atau hambatan apa saja yang dialami selama proses riset berlangsung dan bagaimana temen temen deal with it. Ini juga merupakan kesempatan bagi temen temen untuk menunjukkan kemampuan dalam berpikir kritis dan menjelaskan ide-ide kompleks dengan cara yang mudah dimengerti. Saran terbaikku adalah coba pelajari konsep science communication dan menjelaskan dengan visual. Setelah wawancara selesai, panelis akan meninjau penampilan calon mahasiswa secara keseluruhan untuk membuat keputusan tentang penerimaan mereka ke program pascasarjana di LSZGS. Di LSZGS, nilai minimal untuk lolos tahap selanjutanya adalah 4/6, kemarin skor admission interviewku 5.5/6, pretty lucky ig hahaha.
-![](/email-loa.png 'Email pengumuman aku lolos admission interview')
+![](/email-loa.webp 'Email pengumuman aku lolos admission interview')
 ## Masuk tahap pemilihan lab
 Pada tahap pemilihan lab di Life Science Zurich Graduate School, temen-temen diberi kesempatan untuk memilih hingga 8 laboratorium dengan urutan prioritas dari yang tertinggi hingga terendah. Platform tersebut menyediakan penjelasan singkat tentang proyek dan metode penelitian di setiap laboratorium, bersama dengan kualifikasi minimal yang dibutuhkan. Dengan adanya sekitar 60 laboratorium yang tersedia, temen-temen memiliki beragam pilihan untuk dipertimbangkan.
 

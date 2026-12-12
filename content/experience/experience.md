@@ -57,7 +57,7 @@ experience:
     description: |2-
         * Participated in a semester-long exchange program in the Biology Department through the **Erasmus+ Scholarship**, earning a GPA of 4.0/4.0.
         * Conducted collaborative research in computational biology, focusing on miRNA as a biomarker, leading to a [publication](https://edodanilyan.com/publication/mirna/).
-        * Detailed grading and experiences can be found in the [report](uploads/erasmus.jpg).
+        * Detailed grading and experiences can be found in the [report](/uploads/erasmus.webp).
 
   - title: Researcher (Intern)
     company: Generasi Biologi Indonesia Foundation
@@ -104,7 +104,7 @@ experience:
         * Participated in a collaborative program between Institut Teknologi Sepuluh Nopember and Kumamoto University.
         * Co-developed a proposal for a microbe-based system to address food waste issues in Surabaya.
         * Conducted data analysis on public waste data and contributed to innovative solutions for renewable energy and waste management.
-        * Access the project attachment [here](uploads/kumamoto.png).
+        * Access the project attachment [here](/uploads/kumamoto.webp).
 
   - title: Student Exchange
     company: Chulalongkorn University
@@ -115,7 +115,7 @@ experience:
     date_end: '2020-05-06'
     description: |2-
         * Participated in a semester-long exchange program in the Biology Department through the **ASEAN & NON-ASEAN Scholarship**.
-        * Achieved high [GPA](uploads/chula.pdf) and worked on a special project about biological control for _Michania mirachanta_ in Saraburi, Thailand, under Prof. Chatchawan Chaisuekul.
+        * Achieved high [GPA](/uploads/chula.pdf) and worked on a special project about biological control for _Michania mirachanta_ in Saraburi, Thailand, under Prof. Chatchawan Chaisuekul.
         * Completed practical coursework in microbial infection, immunity, biodiversity, and environmental science.
 
 design:

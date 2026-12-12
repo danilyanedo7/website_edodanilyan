@@ -108,7 +108,7 @@ projects: []
 
 <div class="about-intro">
   <div>
-    <img src="/aboutme.jpeg" alt="Edo at his master's graduation">
+    <img src="/aboutme.webp" alt="Edo at his master's graduation">
   </div>
   <div class="about-intro__copy">
     <p>I’m a PhD researcher at the University of Vienna, where I study microbial growth, cell size, and metabolism in aquatic systems. Most days involve chemostats, automated bioreactors, single-cell measurements, and R.</p>

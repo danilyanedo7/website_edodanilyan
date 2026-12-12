@@ -46,7 +46,7 @@ After that, curiosity took over. I moved from data manipulation into visualizati
 
 Stack Overflow, forums, social media groups, and other people's GitHub repositories were a huge part of this process. Most of the time, someone had already encountered my error. The difficult part was learning how to describe the problem well enough to find their answer.
 
-![Code anywhere](/code2.jpeg 'Code anywhere')
+![Code anywhere](/code2.webp 'Code anywhere')
 
 # What I wish I had done earlier
 
@@ -60,7 +60,7 @@ Most importantly, read code written by other people. Run it, modify it, and see 
 
 Courses can give you structure but you do not need to wait until you complete a curriculum before working on something real. And if you need a very specific explanation for free, there is probably a random Indian guy on YouTube who has already saved thousands of students :D.
 
-![Code anywhere](/code3.jpeg 'Code anywhere')
+![Code anywhere](/code3.webp 'Code anywhere')
 
 # Where it led me
 

@@ -31,7 +31,7 @@ Long story short, we received an announcement that Mycofoam Team had the opportu
 Chandra and I went to Jakarta early on August 12, 2022. Meanwhile, Aida from Bogor and Aysya (Ica) were already in Jakarta for the application stage for their master study visa to Taiwan. We left early for pitching practice and made preparations before competing on August 15, 2022. Our trip was fully financially supported by BAT, including lodging at the Neo Tandean Hotel and transportation in Jakarta.
 
 This competition is one of the most fun competitions I've ever participated in. Unique team members, interesting places and novelties. On August 14 we had pitching practice together. But filled with laughter. I dont need to explain this, let this photo below explain it to you.
-![Me and Chandra](/BAT1.jpg 'Me and Chandra')
+![Me and Chandra](/BAT1.webp 'Me and Chandra')
 
 That night we became impulsive and bought Junkfood at Blok M mall. That night was also the deadline for our final pitchdeck submission. We did file transmissions while enjoying juicy burgers and the frenetic atmosphere of the mall. I don't really like crowds, but it's okay if there's food I like, lol. After that, we returned to the hotel and had a nice rest.
 
@@ -42,14 +42,14 @@ At 8 AM, we had a discussion with our mentor, Jonathan Sembiring, Joe gave us ad
 Pitching went smoothly, we also really enjoyed the QnA stage. We also get so many new insights from this competition. Pitching lasts for 30 minutes. After that we went out to enjoy a glass of cold coffee while waiting for the office tour activities.
 
 The office here is so comfortable. Complete facilities and comfortable atmosphere really tempt us to build a career in this company, lol. Btw, after that we had time to take pictures together in the outdoor area. Here are the photos:
-![Mycofoam Team](/BAT2.jpg 'Mycofoam Team')
-![Mycofoam Team](/BAT3.jpg 'Mycofoam Team')
-![Mycofoam Team](/BAT4.jpg 'Mycofoam Team')
-![Mycofoam Team](/BAT5.jpg 'Mycofoam Team')
+![Mycofoam Team](/BAT2.webp 'Mycofoam Team')
+![Mycofoam Team](/BAT3.webp 'Mycofoam Team')
+![Mycofoam Team](/BAT4.webp 'Mycofoam Team')
+![Mycofoam Team](/BAT5.webp 'Mycofoam Team')
 Then we return to the hotel to rest before awarding night which will be held at 6:30 p.m. Awarding is held at Basic Instinct Culinary.
 
-![Mycofoam Team](/BAT6.jpg 'Mycofoam Team')
-![Mycofoam Team](/BAT7.jpg 'Mycofoam Team')
+![Mycofoam Team](/BAT6.webp 'Mycofoam Team')
+![Mycofoam Team](/BAT7.webp 'Mycofoam Team')
 During awarding night, we made new connections with 9 other teams. We also had time to discuss with mentors, judges and also people who work at BAT. Even though we failed to make the top 3, we are happy to go home with lots of new insights and connections. Thank you BAT, hopefully next year we can participate in this competition again.
 
 For those of you who are willing to have a discussion with me, schedule a  <a href="https://edodanilyan.com/#contact">discovery call</a>

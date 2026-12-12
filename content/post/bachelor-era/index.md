@@ -21,7 +21,7 @@ projects: []
 When I think about my undergrad years, I remember all the unusual places where I studied. I once gave a presentation from the middle of a forest. Another time, I hiked up a volcano with a ppt file on my phone and hoped the signal would not disappear. I did assignments at the beach, travelled between deadlines, and ended one day of fieldwork by lying under the stars and looking at the Milky Way. Those years were busy, tiring, and sometimes strange. But they were also some of the **best years** of my life.
 
 <figure style="width:100%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/unilife.jpeg" alt="Slice of uni life" style="width:100%;">
+  <img class="special-img-class" src="/unilife.webp" alt="Slice of uni life" style="width:100%;">
   <figcaption style="font-style: italic;">Slice of uni life</figcaption>
 </figure>
 
@@ -31,7 +31,7 @@ One of my first trips was a biodiversity survey in the highlands of Pasuruan. Th
 
 We ate salak straight from the tree. It was sweet, a little sour, and crunchy. Later, our hosts gave us a delicious home cooked dinner and let us stay in a guesthouse. That night, I photographed the Milky Way. We sat together and talked about MaxEnt, coffee beans, birds, and how people find research funding. It was very cold, so we slept in sleeping bags.
 <figure style="width:70%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/pasuruan.jpeg" alt="That night we spent hours talking under the milkyway" style="width:100%;">
+  <img class="special-img-class" src="/pasuruan.webp" alt="That night we spent hours talking under the milkyway" style="width:100%;">
   <figcaption style="font-style: italic;">That night, we spent hours talking under the Milky Way</figcaption>
 </figure>
 
@@ -40,12 +40,12 @@ We ate salak straight from the tree. It was sweet, a little sour, and crunchy. L
 Another time, I joined an overnight camp at a mangrove site in Gresik. We walked along muddy paths, watched birds, cooked together, and talked late into the night. We slept in a simple hut near the sea. The next morning, we helped with a small event for local kindergarten children. I also lost my water bottle along the way. I never told my foster mom because I knew she would scold me, lol.
 
 <figure style="width:70%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/gresik1.jpeg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/gresik1.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">Overnight camping at mangrove forest</figcaption>
 </figure>
 
 <figure style="width:70%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/gresik2.jpeg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/gresik2.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">Overnight camping at mangrove forest</figcaption>
 </figure>
 
@@ -65,13 +65,13 @@ One part I still remember is *malam keakraban* in 2019. Our whole class rented a
 Even our practical classes could become small adventures. Sometimes we had to bring live specimens, such as ferns, guppies, birds, and even a monitor lizard. Once, we travelled two hours from Surabaya and hiked near a waterfall to find the right specimens. We caught guppies and tried to catch a monitor lizard. In the end, we gave up and bought one instead from the local seller in bratang market.
 
 <figure style="width:70%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/praktikum.jpeg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/praktikum.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">Waiting for the lab activities</figcaption>
 </figure>
 
 The workload was serious. The fifth semester was the hardest. I took 24 SKS, around 32 ECTS, including five lab courses. Every week, I had to write five complete lab reports by hand. Each one needed an introduction, methods, results, discussion, and references in APA style. There was no copy and paste. I spent hours bent over the paper, hoping my hand would not cramp too early, hahaha. i survived tho.
 <figure style="width:70%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/hw_report.jpeg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/hw_report.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">Handwritten report</figcaption>
 </figure>
 
@@ -79,14 +79,14 @@ On many nights, we worked from one coffee shop to another. We started around 7 p
 
 We also had to earn credits from extracurricular activities. ITS tracked both our academic results and our non academic activities, and we had to meet the minimum for both. It was exhausting, but somehow we kept going.
 <figure style="width:100%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/kepanitiaan1.jpeg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/kepanitiaan1.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">Organizing biological opus fair</figcaption>
 </figure>
 
 At the same time, I joined competitions in scientific writing, business proposals, debating, and anything else that looked interesting. In my second semester, I represented ITS at a national debating competition at POLINEMA. Once, I submitted three proposals in one week. After a while, that kind of schedule felt normal.
 
 <figure style="width:70%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/BAT5.jpg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/BAT5.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">British American Tobacco Business Competition—we made the top 10, babyyyy!</figcaption>
 </figure>
 
@@ -94,13 +94,13 @@ Some courses required us to present scientific papers. We had to read difficult 
 
 During the breaks and sometimes during the semester when I had time, I managed tp travelled. I visited Ijen Crater, Baluran National Park, Bromo, and Mount Penanggungan. I went freediving at Ketapang Island and birdwatching at Mangrove Wonorejo. I also joined beach clean ups, mangrove restoration activities, and fundraising events. I was always doing something, anything almost.
 <figure style="width:100%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/penanggungan.jpeg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/penanggungan.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">Penanggungan mountain</figcaption>
 </figure>
 
 My exchange program in Thailand was not calm either. While I was collecting insects, a group of dogs chased me and I had to cycle away as fast as I could. I was not used to seeing dogs so I panicked. On another day, I almost stepped on a cobra chilling in a bush. I froze even though I actually like snakes! These stories are funny now, but they were scary at the time. I did not expect insect sampling to involve escaping from dogs and nearly stepping on a cobra.
 <figure style="width:100%; margin: 0 auto; text-align: center;">
-  <img class="special-img-class" src="/compilation_chula.jpeg" alt="" style="width:100%;">
+  <img class="special-img-class" src="/compilation_chula.webp" alt="" style="width:100%;">
   <figcaption style="font-style: italic;">Student exchange program - Chulalongkorn University Thailand</figcaption>
 </figure>
 

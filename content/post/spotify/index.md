@@ -113,7 +113,7 @@ streaminghours <- ggplot(streaminghoursdata, aes(x = date, y = hours)) +
   theme_minimal()
 streaminghours
 ```
-![streaminghours](/spot_streaminghours.jpeg 'streaminghours')
+![streaminghours](/spot_streaminghours.webp 'streaminghours')
 # Playback activity per particular artist
 ```{r, warning=TRUE}
 hoursartist <- myspotify %>% 
@@ -129,7 +129,7 @@ hoursartist <- myspotify %>%
   theme_minimal()
 hoursartist
 ```
-![hoursartist](/spot_hoursartist.jpeg 'hoursartist')
+![hoursartist](/spot_hoursartist.webp 'hoursartist')
 
 
 # Most listened artist (more than 37 hours)
@@ -158,7 +158,7 @@ minutesmostlistened <- myspotify %>%
   coord_flip()
 minutesmostlistened
 ```
-![minutesmostlistened](/spot_minutesmostlistened.jpeg 'minutesmostlistened')
+![minutesmostlistened](/spot_minutesmostlistened.webp 'minutesmostlistened')
 
 # Playback activity by date and time of day
 ```{r, warning=FALSE}
@@ -177,7 +177,7 @@ timeday <- myspotify %>%
   theme_minimal()
 timeday
 ```
-![timeday](/spot_timeday.jpeg 'timeday')
+![timeday](/spot_timeday.webp 'timeday')
 
 
 # Weekly activity from 0 to 24 hours
@@ -200,7 +200,7 @@ plothoursday <- hoursday %>%
   theme_minimal()
 plothoursday
 ```
-![plothoursday](/spot_plothoursday.jpeg 'plothoursday')
+![plothoursday](/spot_plothoursday.webp 'plothoursday')
 
 # Playback pattern difference between weekday and weekend
 ```{r, warning=FALSE}
@@ -218,7 +218,7 @@ daytype <- hoursday %>%
   theme_minimal()
 daytype
 ```
-![daytype](/spot_daytype.jpeg 'daytype')
+![daytype](/spot_daytype.webp 'daytype')
 
 Note: This is the most enjoyable personal project because I can see and understand the pattern of my spotify playback :D. 
 

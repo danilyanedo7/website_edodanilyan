@@ -36,10 +36,10 @@ remotes::install_github('rstudio/flexdashboard')
 
 ## Dashboard Collection
 1. [Tetanus Infection.](https://danilyanedo7.github.io/dashboard/)
-![Web view of Tetanus Infection Dashboard](/tetanus.png 'Web view of Tetanus Infection Dashboard')
+![Web view of Tetanus Infection Dashboard](/tetanus.webp 'Web view of Tetanus Infection Dashboard')
 
 2. [Palmer Penguins.](https://danilyanedo7.github.io/penguin-dashboard/)
-![Web view of Palmer Penguins Dashboard](/palmerpenguin.png 'Web view of Palmer Penguins Dashboard')
+![Web view of Palmer Penguins Dashboard](/palmerpenguin.webp 'Web view of Palmer Penguins Dashboard')
 
 3. [Kaggle Energy Dashboard.](https://danilyanedo7.github.io/kaggle-energy/)
 

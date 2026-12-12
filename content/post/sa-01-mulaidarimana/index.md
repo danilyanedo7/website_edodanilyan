@@ -92,8 +92,8 @@ Namun ada syarat krusial yaitu CV, transcript, dan sertifikat kemampuan bahasa (
 
 Aku kebiasaan bikin mind map untuk seluruh kegiatanku buat menstrukturisasi alur pikiranku agar jadi lebih rapi, berikut contohnya pas persiapan S3 dulu. Nah mindmap ini biasa kubuat pakai, SimpleMind Pro.
 
-![](/mindmap1.jpeg 'Mind Map Umum')
-![](/mindmap2.jpeg 'Mind Map Khusus')
+![](/mindmap1.webp 'Mind Map Umum')
+![](/mindmap2.webp 'Mind Map Khusus')
 
 # Penutup
 
