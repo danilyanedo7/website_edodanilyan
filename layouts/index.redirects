@@ -3,6 +3,8 @@
 # Documentation: https://docs.netlify.com/routing/redirects/
 /post/portofolio/ /projects/ 301
 /post/portfolio/ /projects/ 301
+/portfolio/ /projects/ 301
+/portfolio/* /projects/ 301
 /project/ /projects/ 301
 /tag/academic/ /tag/academic-life/ 301
 /tag/coe-microplanet/ /tag/microplanet/ 301
