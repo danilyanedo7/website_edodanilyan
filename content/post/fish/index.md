@@ -127,11 +127,11 @@ The theory is that DAPI marks every cell, EUB-FLUOS lights up most bacteria, and
   <figcaption>A drawing, not data.</figcaption>
 </figure>
 
-These are the real images, from *E. coli* growing at two different rates, one slow at 0.1 per hour (doubling in about 7 hours) and one fast at 0.6 per hour (doubling in about 70 minutes). The microscope recrods each channel as a grey image, and the colours and the merge are added on the computer.
+These are the real images, from *E. coli* growing at two different rates, one slow at 0.1 per hour (doubling in about 7 hours) and one fast at 0.6 per hour (doubling in about 70 minutes). They come from a confocal microscope, which only collects light from a thin slice of the sample, so the cells look much sharper. This time the third channel is WGA (wheat germ agglutinin) instead of DAPI, a protein that sticks to the cell wall and draws an outline around each cell. The microscope recrods each channel as a grey image, and the colours and the merge are added on the computer.
 
 <figure>
-  <img src="fish-channels-merge.webp" alt="Real microscopy of E. coli in four columns (DAPI, 16S probe, 23S probe, merge) for slow growth at 0.1 per hour and fast growth at 0.6 per hour" loading="lazy">
-  <figcaption>Both rows use the same display contrast.</figcaption>
+  <img src="fish-confocal-channels.webp" alt="Confocal microscopy of E. coli in four columns (16S probe, 23S probe, WGA cell wall stain, merge) for slow growth at 0.1 per hour, a dense cluster of large rods, and fast growth at 0.6 per hour, scattered smaller rods" loading="lazy">
+  <figcaption>Both rows are at the same scale, so you can compare cell sizes, but each panel has its own contrast, so brightness can't be compared. The images were sharpened with the microscope's deconvolution.</figcaption>
 </figure>
 
 You can swicth the channels on and off below, or flip between slow and fast growth.
@@ -145,36 +145,36 @@ You can swicth the channels on and off below, or flip between slow and fast grow
 .fv-name { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.65; margin-right: 0.2rem; }
 .fv-btn { margin: 0; padding: 0.28rem 0.75rem; border: 1.5px solid currentColor; border-radius: 999px; font-size: 0.86rem; line-height: 1.3; cursor: pointer; opacity: 0.55; user-select: none; transition: opacity 0.2s, background-color 0.2s, color 0.2s; }
 .fv-btn:hover { opacity: 0.85; }
-.fv-btn-dapi { color: #4f7cff; } .fv-btn-16s { color: #1fb85a; } .fv-btn-23s { color: #ef5a1f; } .fv-btn-rate { color: #0f6876; }
+.fv-btn-16s { color: #1fb85a; } .fv-btn-23s { color: #ef5a1f; } .fv-btn-wga { color: #c03ae0; } .fv-btn-rate { color: #0f6876; }
 #fv-slow:checked ~ .fv-controls .fv-btn-slow, #fv-fast:checked ~ .fv-controls .fv-btn-fast,
-#fv-dapi:checked ~ .fv-controls .fv-btn-dapi, #fv-16s:checked ~ .fv-controls .fv-btn-16s,
+#fv-wga:checked ~ .fv-controls .fv-btn-wga, #fv-16s:checked ~ .fv-controls .fv-btn-16s,
 #fv-23s:checked ~ .fv-controls .fv-btn-23s { opacity: 1; background-color: currentColor; }
 #fv-slow:checked ~ .fv-controls .fv-btn-slow span, #fv-fast:checked ~ .fv-controls .fv-btn-fast span,
-#fv-dapi:checked ~ .fv-controls .fv-btn-dapi span, #fv-16s:checked ~ .fv-controls .fv-btn-16s span,
+#fv-wga:checked ~ .fv-controls .fv-btn-wga span, #fv-16s:checked ~ .fv-controls .fv-btn-16s span,
 #fv-23s:checked ~ .fv-controls .fv-btn-23s span { color: #fff; }
 #fv-slow:focus-visible ~ .fv-controls .fv-btn-slow, #fv-fast:focus-visible ~ .fv-controls .fv-btn-fast,
-#fv-dapi:focus-visible ~ .fv-controls .fv-btn-dapi, #fv-16s:focus-visible ~ .fv-controls .fv-btn-16s,
+#fv-wga:focus-visible ~ .fv-controls .fv-btn-wga, #fv-16s:focus-visible ~ .fv-controls .fv-btn-16s,
 #fv-23s:focus-visible ~ .fv-controls .fv-btn-23s { outline: 2px solid #e58500; outline-offset: 2px; }
 .fv-stage { position: relative; width: 100%; aspect-ratio: 1 / 1; background: #000; border-radius: 8px; overflow: hidden; }
 .fv-stack { position: absolute; inset: 0; display: none; }
 .fv-stack img { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0 !important; max-width: none; mix-blend-mode: screen; transition: opacity 0.25s; }
 #fv-slow:checked ~ .fv-stage .fv-slow, #fv-fast:checked ~ .fv-stage .fv-fast { display: block; }
-#fv-dapi:not(:checked) ~ .fv-stage .fv-dapi, #fv-16s:not(:checked) ~ .fv-stage .fv-16s, #fv-23s:not(:checked) ~ .fv-stage .fv-23s { opacity: 0; }
-.fv-scale { position: absolute; right: 4%; bottom: 4%; width: 15.02%; height: 5px; background: #fff; }
+#fv-wga:not(:checked) ~ .fv-stage .fv-wga, #fv-16s:not(:checked) ~ .fv-stage .fv-16s, #fv-23s:not(:checked) ~ .fv-stage .fv-23s { opacity: 0; }
+.fv-scale { position: absolute; right: 4%; bottom: 4%; width: 16.21%; height: 5px; background: #fff; }
 .fv-scale span { position: absolute; bottom: 9px; left: 50%; transform: translateX(-50%); color: #fff; font-size: 0.85rem; white-space: nowrap; }
 .fish-viewer figcaption { margin-top: 0.6rem; }
 @media (prefers-reduced-motion: reduce) { .fv-btn, .fv-stack img { transition: none; } }
 </style>
 
 <figure class="fish-viewer" aria-label="Interactive channel viewer">
-<input type="radio" name="fv-rate" id="fv-slow" checked><input type="radio" name="fv-rate" id="fv-fast"><input type="checkbox" id="fv-dapi" checked><input type="checkbox" id="fv-16s" checked><input type="checkbox" id="fv-23s" checked>
+<input type="radio" name="fv-rate" id="fv-slow" checked><input type="radio" name="fv-rate" id="fv-fast"><input type="checkbox" id="fv-16s" checked><input type="checkbox" id="fv-23s" checked><input type="checkbox" id="fv-wga" checked>
 <div class="fv-controls">
 <div class="fv-group"><span class="fv-name">Growth</span><label for="fv-slow" class="fv-btn fv-btn-rate fv-btn-slow"><span>0.1 per hour</span></label><label for="fv-fast" class="fv-btn fv-btn-rate fv-btn-fast"><span>0.6 per hour</span></label></div>
-<div class="fv-group"><span class="fv-name">Channels</span><label for="fv-dapi" class="fv-btn fv-btn-dapi"><span>DAPI</span></label><label for="fv-16s" class="fv-btn fv-btn-16s"><span>16S</span></label><label for="fv-23s" class="fv-btn fv-btn-23s"><span>23S</span></label></div>
+<div class="fv-group"><span class="fv-name">Channels</span><label for="fv-16s" class="fv-btn fv-btn-16s"><span>16S</span></label><label for="fv-23s" class="fv-btn fv-btn-23s"><span>23S</span></label><label for="fv-wga" class="fv-btn fv-btn-wga"><span>WGA</span></label></div>
 </div>
 <div class="fv-stage">
-<div class="fv-stack fv-slow"><img class="fv-dapi" src="viewer-slow-dapi.webp" alt="DAPI channel, slow growth"><img class="fv-16s" src="viewer-slow-16s.webp" alt="16S channel, slow growth"><img class="fv-23s" src="viewer-slow-23s.webp" alt="23S channel, slow growth"></div>
-<div class="fv-stack fv-fast"><img class="fv-dapi" src="viewer-fast-dapi.webp" alt="DAPI channel, fast growth"><img class="fv-16s" src="viewer-fast-16s.webp" alt="16S channel, fast growth"><img class="fv-23s" src="viewer-fast-23s.webp" alt="23S channel, fast growth"></div>
+<div class="fv-stack fv-slow"><img class="fv-wga" src="viewer-slow-wga.webp" alt="WGA channel, slow growth"><img class="fv-16s" src="viewer-slow-16s.webp" alt="16S channel, slow growth"><img class="fv-23s" src="viewer-slow-23s.webp" alt="23S channel, slow growth"></div>
+<div class="fv-stack fv-fast"><img class="fv-wga" src="viewer-fast-wga.webp" alt="WGA channel, fast growth"><img class="fv-16s" src="viewer-fast-16s.webp" alt="16S channel, fast growth"><img class="fv-23s" src="viewer-fast-23s.webp" alt="23S channel, fast growth"></div>
 <div class="fv-scale"><span>5 µm</span></div>
 </div>
 </figure>
@@ -192,28 +192,29 @@ The masks come from my own Python toolbox, *ecoli_analyzer*, which uses [Omnipos
 
 My first try drew masks on the rRNA signal, and neighbouring cells merged into one blob through their glow. One mask even landed on the empty space beetween cells. Counting several cells as one inflates the bright end of the data, so I dropped this version
 
-<figure>
-  <img src="seg-fail-merged-background.webp" alt="Two failed masks: several rods merged into one irregular outline, and a mask drawn on background between cells" loading="lazy">
-</figure>
-
 My second try used the DAPI image, where cells are sharp and well separated. The problem is that DAPI marks the DNA, which does not fill the whole cell, so some masks covered only part of the glowing cell.
-
-<figure>
-  <img src="seg-fail-dapi-partial.webp" alt="DAPI-based masks that cover only a small part of cells that glow in the 16S and 23S channels" loading="lazy">
-</figure>
 
 The version I use now runs Omnipose on the 16S image, uses DAPI to check that there is DNA inside, and keeps only masks that look like one single rod, with the right width, no pinch in the middle, and no contact with the image edge. Anything doubtful gets excluded rather than fixed, so a Y-shaped blob of touching cells is thrown out together with the cells inside it.
 
-<figure>
-  <img src="seg-rejected-irregular.webp" alt="Irregular and Y-shaped masks over touching cells, excluded by the rod filter" loading="lazy">
-</figure>
-
-<figure>
-  <img src="qc-fish-accepted-excluded.webp" alt="16S channel crops for slow and fast growth with accepted masks outlined in green and excluded masks in orange" loading="lazy">
-  <figcaption>Accepted masks in green, excluded in orange.</figcaption>
-</figure>
-
 Out of 23,872 candidate masks across 12 image fields, 10,134 passed (3,175 slow and 6,959 fast). Most of the excluded ones had the wrong width, a branched outline, or a shape that was too short or round.
+
+All of that was on my first round of images, taken before the confocal ones, and the numbers in the rest of this post still come from them. The confocal images are a lot friendlier to segment, because the cells are sharp and the gaps between them stay dark. WGA helps too, since it marks the cell wall and has nothing to do with the rRNA, and on the fast-growing cells Omnipose outlines almost every rod on its own.
+
+<figure>
+  <img src="fish-confocal-masks.webp" alt="Confocal WGA image of fast-growing E. coli with 64 Omnipose masks outlined in cyan, one around each rod" loading="lazy">
+  <figcaption>Omnipose outlines in cyan, drawn on the WGA channel of one field.</figcaption>
+</figure>
+
+The masks are still not perfect, though. In the dense clump of slow-growing cells, a dark gap between cells can get its own mask, and a pinched rod that is probably two cells ends up as one mask. WGA is patchy in the slow sample, with bright spots and broken rings, so it cuts some cells into pieces, and on the edge of the scan Omnipose drew masks where there are no cells at all. So be careful with segmentation, and always look at the masks before trusting the numbers that come out of them.
+
+<figure>
+  <img src="fish-confocal-bad-masks.webp" alt="Four close-ups of wrong masks in yellow: a mask on a dark gap between cells, one mask over a pinched rod, a cell cut into three WGA masks, and masks on the dark edge of the scan" loading="lazy">
+  <figcaption>Wrong masks in yellow, the others in cyan. In the third panel, the white line is the 16S mask of the same cell.</figcaption>
+</figure>
+
+For finding the cells in the first place, WGA can work better than DAPI in some cases. DAPI stains the DNA, which sits inside the cell and does not fill it, and that is why some of my DAPI masks on the first images covered only part of a cell. WGA stains the envelope around the cell, which is a much better proxy for its perimeter, so in the fast sample, where the stain is even, the WGA outline is the edge of the whole cell. It even shows a bright line where a cell is pinching in two, and the pinched rod in the second panel above gets two WGA masks, split right at the pinch. In the slow sample the WGA is patchy, though, and that is exactly what cut cells into pieces.
+
+Nile Red, a dye that sticks to the fats in the cell membrane, is another option, and one of the confocal slides was stained with it instead of WGA. Be careful with channel overlap, though. Nile Red glows over a wide range of colours, including the 557–633 nm band where the microscope collects the Cy3 light, so on that slide the 23S channel came out 3.5 times as bright as 16S, against about 0.4 times on the WGA slides. Most of that extra light is probably Nile Red leaking into the 23S channel rather than more 23S rRNA, so whichever stain you use to find the cells, check that its colour stays out of your probe channels.
 
 ## A second look at cell size
 
