@@ -31,9 +31,7 @@ I like automation, and I was too lazy to count and measure the bacteria in my mi
 
 ## Why I built it
 
-My old routine was to segment one image, process it, save the CSV, make the plots, then open the next image and do the whole thing again. This is fine for one image, but my [rRNA-FISH experiment](/post/fish/) already had 12 image fields from only two cultures, and I am realy too lazy for that
-
-I said in that post that I would share my code, so here is the first part of it. The tool is a simple wrapper around [Omnipose](https://github.com/kevinjohncutler/omnipose), a deep-learning model made for bacteria, and Omnipose is the one actually finding the cells. I only wrote the part that goes through all the images, measures the cells, and makes the CSV and the plots.
+My [rRNA-FISH experiment](/post/fish/) had 12 image fields from only two cultures, and my old routine meant segmenting each image, saving its CSV, making the plots, then starting over. But Omnipose only handled finding the cells, I still needed a way to process every image and collect the results consistently. Therefore, I built this Python wrapper to run a whole folder through [Omnipose](https://github.com/kevinjohncutler/omnipose), measure the cells, and save the CSV files and plots. I had promised to share the code in the FISH post, so here it is
 
 ## When is it useful?
 
