@@ -58,3 +58,7 @@
     type();
   })();
 </script>
+{{ $garden := resources.Get "js/contribution-garden.js" | minify | fingerprint }}
+<script src="{{ $garden.RelPermalink }}" integrity="{{ $garden.Data.Integrity }}" crossorigin="anonymous" defer></script>
+{{ $photoRoll := resources.Get "js/photo-roll.js" | minify | fingerprint }}
+<script src="{{ $photoRoll.RelPermalink }}" integrity="{{ $photoRoll.Data.Integrity }}" crossorigin="anonymous" defer></script>

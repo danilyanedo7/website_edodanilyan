@@ -9,7 +9,7 @@ authors:
   - Muhammad Ikhsan
 tags: [data visualization, sonification]
 categories: []
-featured: true
+featured: false
 date: 2026-11-16T00:00:00+01:00
 external_link: "https://danilyanedo7.github.io/rongawi-submission-nasa/"
 image:

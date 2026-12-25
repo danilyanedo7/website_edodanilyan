@@ -239,15 +239,6 @@ body:not(.no-navbar) {
   box-shadow: none;
 }
 
-#about .credential-kicker {
-  margin: 0 0 0.25rem;
-  color: $sta-primary;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 #about .credential-card-inner > h2 {
   margin: 0 0 1.1rem;
   font-size: 1.4rem;
@@ -306,7 +297,7 @@ body:not(.no-navbar) {
   left: 0;
   width: 0.65rem;
   height: 0.65rem;
-  background: $sta-primary;
+  background: #7f7f7f;
   border-radius: 50%;
 }
 
@@ -604,6 +595,377 @@ body:not(.no-navbar) {
 
 .site-footer a {
   color: rgba(255, 255, 255, 0.72);
+}
+
+/* Compact GitHub contribution grid on the projects page. */
+.edp-github {
+  margin-top: clamp(3rem, 6vw, 5rem);
+  padding-top: 0;
+  color: #202326;
+  background: #fff;
+}
+
+.github-garden {
+  padding: 0;
+  background: #fff;
+}
+
+.github-garden-topline,
+.github-garden-bottomline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1.2rem;
+}
+
+.github-garden-total {
+  margin: 0;
+  color: #202326;
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.github-garden-profile {
+  color: #0f6876 !important;
+  font-size: 0.88rem;
+  font-weight: 550;
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+}
+
+.github-garden-profile:hover,
+.github-garden-profile:focus-visible {
+  color: #122140 !important;
+  text-decoration: underline;
+}
+
+.github-garden-plot {
+  --garden-cell: 11px;
+  --garden-gap: 3px;
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  gap: 0.55rem;
+  margin-top: 1.15rem;
+}
+
+.github-garden-weekdays {
+  display: grid;
+  grid-template-rows: repeat(7, var(--garden-cell, 11px));
+  gap: var(--garden-gap, 3px);
+  margin-top: 1.65rem;
+  color: #69716c;
+  font-size: 0.63rem;
+  line-height: 1;
+}
+
+.github-garden-weekdays span:nth-child(1) { grid-row: 1; }
+.github-garden-weekdays span:nth-child(2) { grid-row: 3; }
+.github-garden-weekdays span:nth-child(3) { grid-row: 5; }
+.github-garden-weekdays span:nth-child(4) { grid-row: 7; }
+
+.github-garden-scroll {
+  min-width: 0;
+  overflow-x: auto;
+  padding: 0.1rem 0.1rem 0.65rem;
+  scrollbar-color: rgba(117, 211, 223, 0.48) rgba(255, 255, 255, 0.08);
+  scrollbar-width: thin;
+}
+
+.github-garden-scroll:focus-visible {
+  outline: 2px solid #75d3df;
+  outline-offset: 3px;
+  border-radius: 0.35rem;
+}
+
+.github-garden-calendar {
+  width: max-content;
+}
+
+.github-garden-months,
+.github-garden-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--garden-weeks, 53), var(--garden-cell));
+  column-gap: var(--garden-gap);
+  width: max-content;
+}
+
+.github-garden-months {
+  min-height: 1.4rem;
+  margin-bottom: 0.25rem;
+  color: #69716c;
+  font-size: 0.7rem;
+}
+
+.github-garden-months span {
+  width: 2.4rem;
+  white-space: nowrap;
+}
+
+.github-garden-grid {
+  grid-template-rows: repeat(7, var(--garden-cell));
+  row-gap: var(--garden-gap);
+}
+
+.github-garden-cell {
+  position: relative;
+  display: block;
+  width: var(--garden-cell);
+  height: var(--garden-cell);
+  overflow: visible;
+  background: rgba(18, 33, 64, 0.08);
+  border: 1px solid rgba(18, 33, 64, 0.04);
+  border-radius: 3px;
+}
+
+.github-garden-cell::before,
+.github-garden-cell::after {
+  position: absolute;
+  bottom: 1px;
+  left: 50%;
+  content: '';
+  pointer-events: none;
+}
+
+.github-garden-cell::before {
+  width: 1px;
+  height: var(--sprout-height, 0);
+  background: var(--sprout-color, transparent);
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+
+.github-garden-cell::after {
+  bottom: 2px;
+  width: 4px;
+  height: 2px;
+  background: var(--sprout-color, transparent);
+  border-radius: 0 100% 0 100%;
+  transform: translateX(0.5px) rotate(-28deg);
+}
+
+.github-garden-cell[data-level='0']::before,
+.github-garden-cell[data-level='0']::after {
+  display: none;
+}
+
+.github-garden-cell[data-level='1'] {
+  --sprout-height: 3px;
+  --sprout-color: #0f6876;
+  background: rgba(15, 104, 118, 0.2);
+}
+
+.github-garden-cell[data-level='2'] {
+  --sprout-height: 4px;
+  --sprout-color: #0f6876;
+  background: rgba(15, 104, 118, 0.38);
+}
+
+.github-garden-cell[data-level='3'] {
+  --sprout-height: 5px;
+  --sprout-color: #0f6876;
+  background: rgba(15, 104, 118, 0.62);
+}
+
+.github-garden-cell[data-level='4'] {
+  --sprout-height: 6px;
+  --sprout-color: #fff;
+  background: #0f6876;
+}
+
+.github-garden-bottomline {
+  margin-top: 0.95rem;
+}
+
+.github-garden-bottomline > p {
+  margin: 0;
+  color: #69716c;
+  font-size: 0.8rem;
+}
+
+.github-garden-legend {
+  display: flex;
+  align-items: center;
+  gap: 0.28rem;
+  color: #69716c;
+  font-size: 0.68rem;
+}
+
+.github-garden-legend i {
+  display: block;
+  width: 0.62rem;
+  height: 0.62rem;
+  border-radius: 2px;
+}
+
+.github-garden-legend i[data-level='0'] { background: rgba(18, 33, 64, 0.08); }
+.github-garden-legend i[data-level='1'] { background: rgba(15, 104, 118, 0.34); }
+.github-garden-legend i[data-level='2'] { background: rgba(15, 104, 118, 0.62); }
+.github-garden-legend i[data-level='3'] { background: rgba(15, 104, 118, 0.82); }
+.github-garden-legend i[data-level='4'] { background: #0f6876; }
+
+/* Small rolling photo stack */
+.photo-roll {
+  position: relative;
+  width: 100%;
+  max-width: 22rem;
+  margin: clamp(2.5rem, 5vw, 4rem) auto 0;
+  color: #202326;
+}
+
+.photo-roll-stage {
+  position: relative;
+  width: 100%;
+  height: 15.25rem;
+  pointer-events: none;
+}
+
+.photo-roll-card {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: block;
+  width: 146px;
+  height: 194px;
+  padding: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 4px solid #fff;
+  border-radius: 2px;
+  box-shadow: 0 12px 28px rgba(18, 33, 64, 0.2);
+  cursor: pointer;
+  pointer-events: auto;
+  transform: translate(calc(-50% + var(--photo-x, 0px)), var(--photo-y, 0px)) rotate(var(--photo-rotate, 0deg));
+  transform-origin: center;
+  transition: transform 420ms cubic-bezier(0.2, 0.75, 0.25, 1), opacity 180ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.photo-roll-card:nth-child(1) { --photo-x: 0px; --photo-y: 8px; --photo-rotate: 0deg; z-index: 5; }
+.photo-roll-card:nth-child(2) { --photo-x: 27px; --photo-y: 2px; --photo-rotate: 7deg; z-index: 4; }
+.photo-roll-card:nth-child(3) { --photo-x: -27px; --photo-y: 4px; --photo-rotate: -7deg; z-index: 3; }
+.photo-roll-card:nth-child(4) { --photo-x: 47px; --photo-y: 12px; --photo-rotate: 13deg; z-index: 2; }
+.photo-roll-card:nth-child(5) { --photo-x: -47px; --photo-y: 13px; --photo-rotate: -13deg; z-index: 1; }
+.photo-roll-card:nth-child(n + 6) { visibility: hidden; opacity: 0; pointer-events: none; }
+
+.photo-roll-card.is-visible {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.photo-roll-card:not(.is-visible) {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.photo-roll-card:focus-visible {
+  outline: 3px solid #0f6876;
+  outline-offset: 5px;
+  z-index: 20 !important;
+}
+
+.photo-roll-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-roll-footer {
+  display: flex;
+  width: 14.5rem;
+  max-width: 100%;
+  margin: 0.55rem auto 0;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.photo-roll-count {
+  color: #69716c;
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+.photo-roll-next {
+  min-height: 2rem;
+  padding: 0.25rem 0;
+  color: #0f6876;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.photo-roll-next:hover,
+.photo-roll-next:focus-visible {
+  color: #122140;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.photo-roll-next:focus-visible {
+  outline: 2px solid #0f6876;
+  outline-offset: 3px;
+}
+
+.photo-roll-caption {
+  max-width: 30ch;
+  min-height: 1.5em;
+  margin: 0.35rem auto 0;
+  color: #69716c;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: pretty;
+}
+
+body.dark .photo-roll {
+  color: #f4f1e8;
+}
+
+body.dark .photo-roll-count,
+body.dark .photo-roll-caption {
+  color: #b7b3aa;
+}
+
+body.dark .photo-roll-next {
+  color: #75d3df;
+}
+
+body.dark .photo-roll-next:hover,
+body.dark .photo-roll-next:focus-visible {
+  color: #f4f1e8;
+}
+
+.github-garden-topline,
+.github-garden-bottomline {
+  justify-content: flex-end;
+}
+
+@media (max-width: 700px) {
+  .github-garden-plot {
+    --garden-cell: 10px;
+    --garden-gap: 3px;
+  }
+
+  .photo-roll-stage {
+    height: 14.5rem;
+  }
+
+  .photo-roll-card {
+    width: 136px;
+    height: 181px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-roll-card {
+    transition: none;
+  }
 }
 
 .featurette .section-subheading {

@@ -15,7 +15,7 @@ bio: Microbial ecology, data science and research.
 interests:
   - Computational Biology
   - Microbial Ecology
-  - Biotechnology
+  - Automation and System Design
   - Wildlife and Conservation
   - Sustainable Development
   - Remote Sensing

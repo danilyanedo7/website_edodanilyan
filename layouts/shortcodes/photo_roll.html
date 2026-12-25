@@ -1,0 +1,31 @@
+{{- $photos := slice
+  (dict "file" "DSC06004.webp" "alt" "Smiling in a mustard jacket on a snowy trail" "caption" "Halo halo from the end of the uphill bit!")
+  (dict "file" "DSC00898.webp" "alt" "Trying out a slingshot outdoors" "caption" "I had a go with the slingshot to see if I could hit anything")
+  (dict "file" "DSC07502.webp" "alt" "Standing in front of a mountain" "caption" "I could’ve looked at that mountain all day")
+  (dict "file" "20260407_070922.webp" "alt" "Looking after a plant" "caption" "I keep checking on this orchid because I was told it likes the attention")
+  (dict "file" "DSC05371.webp" "alt" "Sitting on a motorbike" "caption" "I borrowed the bike just long enough to take this photo")
+  (dict "file" "DSC09180.webp" "alt" "Outside on a mountain trail" "caption" "I wore the same mask on the trail that I’d packed for everything else")
+  (dict "file" "20250713_124427.webp" "alt" "Taking a mirror photo in an elevator" "caption" "I took a picture because I liked how I looked in the elevator mirror")
+  (dict "file" "DSCF9869.webp" "alt" "Sitting on a rock in the woods" "caption" "I found a rock to sit on when I needed a break from walking")
+  (dict "file" "IMG_20240402_153443.webp" "alt" "Posing by a glass wall with plants" "caption" "The no-smoking sign made it into my photo with the plants")
+  (dict "file" "DSC04997.webp" "alt" "Standing in a sunny meadow" "caption" "It was sunny enough that even a photo of me holding a water bottle seemed like a good idea")
+  (dict "file" "DSC03024.webp" "alt" "Swimming in a lake" "caption" "I’m counting that swim as fieldwork")
+  (dict "file" "20261015_133614.webp" "alt" "Standing beside a sign with a cartoon Bieber" "caption" "I saw a cartoon Bieber on a sign and had to take a picture with it")
+  (dict "file" "20251227_132602.webp" "alt" "On skis at a snowy resort" "caption" "I felt pretty confident on skis as long as I stood still")
+-}}
+
+<section class="photo-roll" data-photo-gallery aria-label="Personal photos">
+  <div class="photo-roll-stage" data-photo-stage>
+    {{- range $index, $photo := $photos }}
+      <button class="photo-roll-card{{ if lt $index 5 }} is-visible{{ end }}" type="button" data-photo-item data-photo-index="{{ $index }}" data-caption="{{ $photo.caption }}" data-photo-alt="{{ $photo.alt }}" aria-label="{{ $photo.alt }} — show caption"{{ if ge $index 5 }} aria-hidden="true" tabindex="-1"{{ end }}>
+        <img src="{{ printf "photos/life/%s" $photo.file | relURL }}" alt="" loading="{{ if eq $index 0 }}eager{{ else }}lazy{{ end }}" decoding="async">
+      </button>
+    {{- end }}
+  </div>
+
+  <div class="photo-roll-footer">
+    <span class="photo-roll-count" data-photo-count aria-live="polite">01 / {{ len $photos }}</span>
+    <button class="photo-roll-next" type="button" data-photo-next aria-label="Next photo">Next</button>
+  </div>
+  <p class="photo-roll-caption" data-photo-caption aria-live="polite" hidden></p>
+</section>

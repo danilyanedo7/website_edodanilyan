@@ -22,7 +22,7 @@ projects: []
   .about-intro {
     display: grid;
     grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
-    align-items: center;
+    align-items: start;
     gap: clamp(2rem, 5vw, 4rem);
     margin-bottom: 2.5rem;
   }
@@ -40,6 +40,10 @@ projects: []
 
   .about-intro__copy p {
     margin: 0;
+  }
+
+  .about-intro__copy p + p {
+    margin-top: 1rem;
   }
 
   .about-guide {
@@ -112,6 +116,8 @@ projects: []
   </div>
   <div class="about-intro__copy">
     <p>I’m a PhD researcher at the University of Vienna, where I study microbial growth, cell size, and metabolism in aquatic systems. Most days involve chemostats, automated bioreactors, single-cell measurements, and R.</p>
+    <p>I studied biology at Institut Teknologi Sepuluh Nopember in Indonesia. Before moving to Vienna, I worked on projects in environmental microbiology and microbial applications in sustainable construction. That mix of laboratory work and data analysis still shapes how I approach research.</p>
+    <p>I use <strong>R</strong> for analysis, visualization, and reproducible reporting. Sometimes I turn what I learn into <a href="https://github.com/danilyanedo7/biocomp">notes and examples</a>, small tools, or tutorials. You can browse my <a href="/projects/">projects</a>, <a href="/post/dashboard_collection/">presentations</a>, or <a href="/uploads/resume.pdf">curriculum vitae</a>.</p>
   </div>
 </div>
 
@@ -126,10 +132,6 @@ projects: []
   </ul>
 </nav>
 
-I studied biology at Institut Teknologi Sepuluh Nopember in Indonesia. Before moving to Vienna, I worked on projects in environmental microbiology and microbial applications in sustainable construction. That mix of laboratory work and data analysis still shapes how I approach research.
-
-I use **R** for analysis, visualization, and reproducible reporting. Sometimes I turn what I learn into [notes and examples](https://github.com/danilyanedo7/biocomp), small tools, or tutorials. You can browse my [projects](/projects/), [presentations](/post/dashboard_collection/), or [curriculum vitae](/uploads/resume.pdf).
-
 Outside academia, I try to remember that not everything has to be productive. I enjoy reading, digital drawing, [photography](https://danilyanedo7.github.io/photography/), bouldering, hiking, cooking, and meeting new people. None of these things needs to become a project, a skill, or an achievement. I simply enjoy doing them.
 
 ## Language
@@ -143,4 +145,6 @@ Outside academia, I try to remember that not everything has to be productive. I 
 Maybe you arrived through a research project, some code, a map, or a photograph. However you found this page, thank you for spending a little time in this corner of the internet. I’m glad you stopped by.
 
 If you also enjoy cooking, send me a recipe you keep coming back to. Or share a photograph you took, a trail you enjoyed, a drawing, or a book you think I should read. It doesn’t have to be about work. I’d be happy to hear from you.
+
+{{< photo_roll >}}
 

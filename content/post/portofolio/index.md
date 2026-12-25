@@ -39,7 +39,7 @@ body.dark .edp-intro{background:transparent}
 .edp-intro-browse{display:flex;width:100%;gap:1rem;margin-top:auto;padding-top:1.5rem;justify-content:space-between;align-items:center}
 .edp-intro-browse p{font-size:.8rem;line-height:1.4;white-space:nowrap}
 .edp-kicker,.edp-meta,.edp-tools{margin:0;color:var(--edp-muted);font-size:.72rem;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
-.edp-showcase{padding:.75rem 0 clamp(3.5rem,6vw,5rem);border-bottom:1px solid var(--edp-line)}
+.edp-showcase{padding:.75rem 0 clamp(3.5rem,6vw,5rem);}
 .edp-controls{display:flex;gap:.5rem;flex:0 0 auto}
 .edp-control{display:grid;width:2.75rem;height:2.75rem;padding:0;border:1px solid var(--edp-line);border-radius:50%;place-items:center;color:var(--edp-ink);background:transparent;font:inherit;font-size:1.2rem;line-height:1;cursor:pointer;transition:border-color .18s ease,color .18s ease,transform .18s ease}
 .edp-control:hover{border-color:var(--edp-ink);color:var(--edp-accent);transform:translateY(-1px)}
@@ -48,7 +48,7 @@ body.dark .edp-intro{background:transparent}
 .edp-rail::-webkit-scrollbar{height:8px}
 .edp-rail::-webkit-scrollbar-track{background:transparent}
 .edp-rail::-webkit-scrollbar-thumb{border-radius:10px;background:var(--edp-line)}
-.edp-card{display:flex;min-height:540px;padding-top:1.15rem;border-top:1px solid var(--edp-line);flex-direction:column;scroll-snap-align:start}
+.edp-card{display:flex;min-height:540px;padding-top:1.15rem;flex-direction:column;scroll-snap-align:start}
 .edp-card-meta{display:flex;min-height:2.2rem;margin-bottom:1.2rem;justify-content:space-between;gap:1.25rem;align-items:center}
 .edp-card-meta .edp-meta{font-size:.64rem;letter-spacing:.1em;white-space:nowrap}
 .edp-card-meta .edp-meta:last-child{text-align:right}
@@ -68,12 +68,11 @@ body.dark .edp-intro{background:transparent}
 .edp-directory-intro{padding-bottom:clamp(2.5rem,5vw,4rem)}
 .edp-directory-intro h2{margin:0 0 1rem;font-size:clamp(2rem,3vw,2.8rem);font-weight:500;line-height:1.06;letter-spacing:-.035em}
 .edp-directory-copy>p{max-width:620px;margin:0;color:var(--edp-muted);font-size:1rem;line-height:1.65}
-.edp-project-group{padding:clamp(2.25rem,4vw,3.25rem) 0;border-top:1px solid var(--edp-line)}
+.edp-project-group{padding:clamp(2.25rem,4vw,3.25rem) 0;}
 .edp-group-heading h3{margin:0 0 .75rem;font-size:clamp(1.45rem,2.3vw,2rem);font-weight:520;line-height:1.12;letter-spacing:-.025em}
 .edp-group-heading p{max-width:310px;margin:0;color:var(--edp-muted);font-size:.9rem;line-height:1.58}
 .edp-group-note{margin-top:1.1rem!important;padding-left:1rem;border-left:2px solid var(--edp-accent);color:var(--edp-ink)!important}
-.edp-index{border-top:1px solid var(--edp-line)}
-.edp-index a{display:grid;grid-template-columns:70px minmax(0,1fr) 155px;gap:1rem;padding:1.35rem 0;border-bottom:1px solid var(--edp-line);align-items:baseline;transition:color .18s ease,padding .18s ease}
+.edp-index a{display:grid;grid-template-columns:70px minmax(0,1fr) 155px;gap:1rem;padding:1.35rem 0;align-items:baseline;transition:color .18s ease,padding .18s ease}
 .edp-index a:hover{padding-left:.35rem;color:var(--edp-accent)}
 .edp-index-date{color:var(--edp-muted);font-size:.77rem;letter-spacing:.06em;text-transform:uppercase}
 .edp-index-title{font-weight:560}
@@ -278,3 +277,5 @@ body.dark .edp-intro{background:transparent}
 </section>
 </section>
 </div>
+
+{{< contribution_garden >}}
