@@ -599,75 +599,36 @@ body:not(.no-navbar) {
 
 /* Compact GitHub contribution grid on the projects page. */
 .edp-github {
+  --garden-label: #69716c;
+  --garden-grass-base: #17534b;
+  --garden-grass-tip: #4a917a;
   margin-top: clamp(3rem, 6vw, 5rem);
-  padding-top: 0;
-  color: #202326;
-  background: #fff;
 }
 
-.github-garden {
-  padding: 0;
-  background: #fff;
+body.dark .edp-github {
+  --garden-label: #b7b3aa;
+  --garden-grass-base: #4f9d83;
+  --garden-grass-tip: #9cdbc0;
 }
 
-.github-garden-topline,
-.github-garden-bottomline {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.65rem 1.2rem;
-}
-
-.github-garden-total {
-  margin: 0;
-  color: #202326;
-  font-size: 0.98rem;
-  font-weight: 600;
-}
-
-.github-garden-profile {
-  color: #0f6876 !important;
+.github-garden-status {
+  display: none;
+  color: var(--garden-label);
   font-size: 0.88rem;
-  font-weight: 550;
-  text-decoration: none;
-  text-underline-offset: 0.2em;
+  text-align: center;
 }
 
-.github-garden-profile:hover,
-.github-garden-profile:focus-visible {
-  color: #122140 !important;
-  text-decoration: underline;
-}
-
-.github-garden-plot {
-  --garden-cell: 11px;
-  --garden-gap: 3px;
-  display: grid;
-  grid-template-columns: 2.25rem minmax(0, 1fr);
-  gap: 0.55rem;
-  margin-top: 1.15rem;
-}
-
-.github-garden-weekdays {
-  display: grid;
-  grid-template-rows: repeat(7, var(--garden-cell, 11px));
-  gap: var(--garden-gap, 3px);
-  margin-top: 1.65rem;
-  color: #69716c;
-  font-size: 0.63rem;
-  line-height: 1;
-}
-
-.github-garden-weekdays span:nth-child(1) { grid-row: 1; }
-.github-garden-weekdays span:nth-child(2) { grid-row: 3; }
-.github-garden-weekdays span:nth-child(3) { grid-row: 5; }
-.github-garden-weekdays span:nth-child(4) { grid-row: 7; }
+[data-garden-state='unavailable'] .github-garden-scroll { display: none; }
+[data-garden-state='unavailable'] .github-garden-status { display: block; }
 
 .github-garden-scroll {
-  min-width: 0;
+  --garden-cell: 16px;
+  --garden-gap: 3px;
+  width: max-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 0.65rem;
   overflow-x: auto;
-  padding: 0.1rem 0.1rem 0.65rem;
   scrollbar-color: rgba(117, 211, 223, 0.48) rgba(255, 255, 255, 0.08);
   scrollbar-width: thin;
 }
@@ -678,131 +639,70 @@ body:not(.no-navbar) {
   border-radius: 0.35rem;
 }
 
-.github-garden-calendar {
-  width: max-content;
-}
-
-.github-garden-months,
 .github-garden-grid {
   display: grid;
   grid-template-columns: repeat(var(--garden-weeks, 53), var(--garden-cell));
-  column-gap: var(--garden-gap);
-  width: max-content;
-}
-
-.github-garden-months {
-  min-height: 1.4rem;
-  margin-bottom: 0.25rem;
-  color: #69716c;
-  font-size: 0.7rem;
-}
-
-.github-garden-months span {
-  width: 2.4rem;
-  white-space: nowrap;
-}
-
-.github-garden-grid {
   grid-template-rows: repeat(7, var(--garden-cell));
-  row-gap: var(--garden-gap);
+  gap: var(--garden-gap);
+  width: max-content;
 }
 
 .github-garden-cell {
   position: relative;
-  display: block;
-  width: var(--garden-cell);
-  height: var(--garden-cell);
-  overflow: visible;
-  background: rgba(18, 33, 64, 0.08);
-  border: 1px solid rgba(18, 33, 64, 0.04);
-  border-radius: 3px;
 }
 
-.github-garden-cell::before,
-.github-garden-cell::after {
+.github-garden-cell::before {
   position: absolute;
-  bottom: 1px;
+  bottom: 0;
   left: 50%;
+  width: 16px;
+  height: 17px;
+  background: linear-gradient(var(--garden-grass-tip), var(--garden-grass-base));
+  /* Tapered ribbons share a base and fan out at different heights. */
+  clip-path: path('M6.5 17 C5.2 13.5 2.3 11 0.2 9 C3.8 9.8 7 12.5 7.7 17 Z M7.2 17 C7.2 12.6 3.3 7 4.3 4 C4.9 7 8.7 11.2 8.4 17 Z M7.6 17 C8.7 10.8 6.6 4.8 9.7 0 C8.6 5.4 10.6 11.2 8.9 17 Z M8.1 17 C9 11.7 11.6 5.7 14.5 4 C12.8 6.6 10.7 12.1 9.3 17 Z M8.8 17 C10.2 13.9 13 10.9 15.8 10.2 C13.6 12 11.8 14.2 10.2 17 Z');
+  opacity: var(--grass-opacity, 1);
+  transform: translateX(-50%) scale(var(--garden-mark-scale, 1))
+    scale(var(--grass-width, 1), var(--grass-height, 1))
+    skewX(var(--grass-lean, 0deg)) scaleY(var(--grass-fold, 1));
+  transform-origin: bottom center;
   content: '';
   pointer-events: none;
 }
 
-.github-garden-cell::before {
-  width: 1px;
-  height: var(--sprout-height, 0);
-  background: var(--sprout-color, transparent);
-  border-radius: 2px;
-  transform: translateX(-50%);
-}
-
-.github-garden-cell::after {
-  bottom: 2px;
-  width: 4px;
-  height: 2px;
-  background: var(--sprout-color, transparent);
-  border-radius: 0 100% 0 100%;
-  transform: translateX(0.5px) rotate(-28deg);
-}
-
-.github-garden-cell[data-level='0']::before,
-.github-garden-cell[data-level='0']::after {
-  display: none;
+.github-garden-cell[data-level='0'] {
+  --grass-width: 0.34;
+  --grass-height: 0.3;
+  --grass-opacity: 0.58;
 }
 
 .github-garden-cell[data-level='1'] {
-  --sprout-height: 3px;
-  --sprout-color: #0f6876;
-  background: rgba(15, 104, 118, 0.2);
+  --grass-width: 0.68;
+  --grass-height: 0.55;
+  --grass-opacity: 0.78;
 }
 
 .github-garden-cell[data-level='2'] {
-  --sprout-height: 4px;
-  --sprout-color: #0f6876;
-  background: rgba(15, 104, 118, 0.38);
+  --grass-width: 0.8;
+  --grass-height: 0.7;
+  --grass-opacity: 0.86;
 }
 
 .github-garden-cell[data-level='3'] {
-  --sprout-height: 5px;
-  --sprout-color: #0f6876;
-  background: rgba(15, 104, 118, 0.62);
+  --grass-width: 0.92;
+  --grass-height: 0.86;
+  --grass-opacity: 0.94;
 }
 
-.github-garden-cell[data-level='4'] {
-  --sprout-height: 6px;
-  --sprout-color: #fff;
-  background: #0f6876;
-}
+@media (prefers-reduced-motion: no-preference) {
+  .github-garden-cell::before {
+    transition: transform 620ms cubic-bezier(0.17, 0.75, 0.34, 1.16);
+  }
 
-.github-garden-bottomline {
-  margin-top: 0.95rem;
+  .github-garden-cell.is-bending::before {
+    transition-duration: 140ms;
+    transition-timing-function: ease-out;
+  }
 }
-
-.github-garden-bottomline > p {
-  margin: 0;
-  color: #69716c;
-  font-size: 0.8rem;
-}
-
-.github-garden-legend {
-  display: flex;
-  align-items: center;
-  gap: 0.28rem;
-  color: #69716c;
-  font-size: 0.68rem;
-}
-
-.github-garden-legend i {
-  display: block;
-  width: 0.62rem;
-  height: 0.62rem;
-  border-radius: 2px;
-}
-
-.github-garden-legend i[data-level='0'] { background: rgba(18, 33, 64, 0.08); }
-.github-garden-legend i[data-level='1'] { background: rgba(15, 104, 118, 0.34); }
-.github-garden-legend i[data-level='2'] { background: rgba(15, 104, 118, 0.62); }
-.github-garden-legend i[data-level='3'] { background: rgba(15, 104, 118, 0.82); }
-.github-garden-legend i[data-level='4'] { background: #0f6876; }
 
 /* Small rolling photo stack */
 .photo-roll {
@@ -941,15 +841,10 @@ body.dark .photo-roll-next:focus-visible {
   color: #f4f1e8;
 }
 
-.github-garden-topline,
-.github-garden-bottomline {
-  justify-content: flex-end;
-}
-
 @media (max-width: 700px) {
-  .github-garden-plot {
-    --garden-cell: 10px;
-    --garden-gap: 3px;
+  .github-garden-scroll {
+    --garden-cell: 12px;
+    --garden-mark-scale: 0.75;
   }
 
   .photo-roll-stage {
