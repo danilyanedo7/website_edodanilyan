@@ -7,7 +7,6 @@ authors: [admin]
 tags: [academic life, reflections]
 categories: []
 date: 2024-06-30T22:37:32+07:00
-lastmod: 2025-01-30T22:37:32+07:00
 featured: false
 draft: false
 image:
@@ -168,6 +167,8 @@ Sometimes people look at my life now and think everything happened easily. They 
 > '*Mimpi itu selayaknya sayap, ia yang akan membawamu terbang kemana pun*' 
 
 > '*Dreams are like wings, they're what will carry you wherever you want to go*'
+
+To my 6 years old me: hey, you did it. You kept our dream alive.
 
 Terima kasih :))
 
